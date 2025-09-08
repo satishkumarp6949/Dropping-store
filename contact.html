@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>DropXpress – Contact</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <!-- Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    /* ========= Base ========= */
+    html{scroll-behavior:smooth}
+    body{font-family:"Segoe UI",Arial,sans-serif;line-height:1.6}
+    html,body{
+        overflow-x: hidden;
+    }
+    .navbar-brand span{font-weight:700}
+    .hero-sm{
+      background:url('https://images.unsplash.com/photo-1521791055366-0d553872125f?auto=format&fit=crop&w=1450&q=60') center/cover no-repeat;
+      min-height:35vh;position:relative;color:#fff
+    }
+    .hero-sm::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.55)}
+    .hero-content{position:relative;z-index:5}
+    .section-title{font-weight:700;margin-bottom:2.5rem}
+    .contact-info i{color:#ffc107;font-size:1.5rem}
+    .map-responsive{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:.5rem}
+    .map-responsive iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+
+    /* ========= ≤ 450 px ========= */
+    @media(max-width:450px){
+      .navbar-brand span{display:none}
+      .hero-sm h1{font-size:1.8rem}
+      .section-title{font-size:1.4rem}
+    }
+     footer {
+      background: #212529;
+      color: #bbb;
+    }
+    footer a {
+      color: #bbb;
+      transition: .3s;
+    }
+    footer a:hover {
+      color: #fff;
+    }
+
+  </style>
+</head>
+<body>
+
+<!-- ========= NAVBAR ========= -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <i class="fa fa-bag-shopping fa-lg text-warning"></i><span>DropXpress</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div id="mainNav" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+        <li class="nav-item">
+          <a class="btn btn-warning ms-lg-3" href="#">
+            <i class="fa fa-shopping-cart"></i>
+            <span id="cart-count" class="badge bg-dark ms-1">0</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ========= HERO ========= -->
+<section class="hero-sm d-flex align-items-center">
+  <div class="container text-center hero-content" data-aos="zoom-in">
+    <h1 class="display-5 fw-bold">Get in Touch</h1>
+    <p class="lead mb-0">We’re here 24/7 – let us know how we can help.</p>
+  </div>
+</section>
+
+<!-- ========= CONTACT INFO ========= -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="section-title text-center" data-aos="fade-up">Reach Us Directly</h2>
+    <div class="row text-center g-4 contact-info">
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <i class="fa fa-phone mb-2"></i>
+        <p class="mb-1 fw-bold">Phone</p>
+        <p class="mb-0 small">+1 (415) 555-0132</p>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <i class="fa fa-envelope mb-2"></i>
+        <p class="mb-1 fw-bold">Email</p>
+        <p class="mb-0 small">support@dropxpress.com</p>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+        <i class="fa fa-location-dot mb-2"></i>
+        <p class="mb-1 fw-bold">HQ Address</p>
+        <p class="mb-0 small">95 Folsom St, San Francisco, CA</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= CONTACT FORM & MAP ========= -->
+<section class="pb-5 bg-light">
+  <div class="container">
+    <div class="row g-5">
+      <!-- form -->
+      <div class="col-lg-6" data-aos="fade-right">
+        <h3 class="mb-4">Send Us a Message</h3>
+        <form id="contactForm" novalidate>
+          <div class="mb-3">
+            <label class="form-label">Name*</label>
+            <input type="text" class="form-control" required>
+            <div class="invalid-feedback">Please provide your name.</div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Email*</label>
+            <input type="email" class="form-control" required>
+            <div class="invalid-feedback">Please provide a valid email.</div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Subject</label>
+            <input type="text" class="form-control">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Message*</label>
+            <textarea class="form-control" rows="5" required></textarea>
+            <div class="invalid-feedback">Message can’t be empty.</div>
+          </div>
+          <button class="btn btn-warning w-100" type="submit">
+            Send Message <i class="fa fa-paper-plane ms-2"></i>
+          </button>
+        </form>
+      </div>
+
+      <!-- map -->
+      <div class="col-lg-6" data-aos="fade-left">
+        <h3 class="mb-4">Our Location</h3>
+        <div class="map-responsive shadow-sm">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.195239423041!2d-122.39486338468196!3d37.78505487975764!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858064b782f1ad%3A0x9198249211820e5e!2s95%20Folsom%20St%2C%20San%20Francisco%2C%20CA%2094105%2C%20USA!5e0!3m2!1sen!2s!4v1700000000000" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= FAQ ========= -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="section-title text-center" data-aos="fade-up">FAQ</h2>
+    <div class="accordion" id="faqAccordion" data-aos="fade-up" data-aos-delay="100">
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="q1">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a1">How long does shipping take?</button>
+        </h2>
+        <div id="a1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">Most orders arrive in 3–7 business days depending on the destination.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="q2">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a2">Do you offer bulk discounts?</button>
+        </h2>
+        <div id="a2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">Yes, contact sales@dropxpress.com for volume pricing.</div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="q3">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a3">Where are your warehouses located?</button>
+        </h2>
+        <div id="a3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">We operate 30+ hubs across North America, Europe, and Asia-Pacific.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= FOOTER ========= -->
+<footer class="py-4 bg-dark text-light text-center">
+  <div class="container small">
+    © <span id="year"></span> DropXpress. All rights reserved.
+    <div>
+        <a href="#"><i class="fab fa-facebook mx-2"></i></a>
+        <a href="#"><i class="fab fa-twitter mx-2"></i></a>
+        <a href="#"><i class="fab fa-instagram mx-2"></i></a>
+      </div>
+  </div>
+</footer>
+
+<!-- ========= TOAST ========= -->
+<div class="position-fixed bottom-0 end-0 p-3" style="z-index:1080">
+  <div id="toast" class="toast align-items-center text-bg-success" role="alert">
+    <div class="d-flex">
+      <div class="toast-body">
+        Message sent successfully! We’ll reply shortly.
+      </div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+</div>
+
+<!-- ========= SCRIPTS ========= -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+AOS.init({duration:800, once:true});
+
+/* ---- Cart counter shared across site ---- */
+const cartCountEl=document.getElementById("cart-count");
+function updateCart(count){localStorage.setItem("dropxpress-cart",count);cartCountEl.textContent=count}
+updateCart(Number(localStorage.getItem("dropxpress-cart"))||0);
+
+/* ---- Contact form validation & toast ---- */
+const form=document.getElementById("contactForm");
+const toastEl=document.getElementById("toast");
+const toast=new bootstrap.Toast(toastEl,{delay:3000});
+
+form.addEventListener("submit",e=>{
+  e.preventDefault();
+  if(!form.checkValidity()){
+    form.classList.add("was-validated");
+    return;
+  }
+  form.reset();
+  form.classList.remove("was-validated");
+  toast.show();
+});
+
+/* ---- Year ---- */
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>DropXpress – About Us</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <!-- Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    /* ============ Base ============ */
+    html{scroll-behavior:smooth}
+    body{font-family:"Segoe UI",Arial,sans-serif;line-height:1.6}
+  html,body{
+        overflow-x: hidden;
+    }    .navbar-brand span{font-weight:700}
+    .hero-sm{
+      background:url('https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=1450&q=60') center/cover no-repeat;
+      min-height:35vh;position:relative;color:#fff
+    }
+    .hero-sm::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.55)}
+    .hero-content{position:relative;z-index:5}
+    .section-title{font-weight:700;margin-bottom:2.5rem}
+    .value-icon{font-size:2rem;color:#ffc107}
+    .timeline::before{
+      content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:#ffc107
+    }
+    .timeline-item{
+      position:relative;padding:1.5rem 2rem;width:50%
+    }
+    .timeline-item:nth-child(odd){left:0;text-align:right}
+    .timeline-item:nth-child(even){left:50%}
+    .timeline-item::after{
+      content:"";position:absolute;top:1.8rem;width:14px;height:14px;border-radius:50%;background:#ffc107;box-shadow:0 0 0 4px #fff
+    }
+    .timeline-item:nth-child(odd)::after{right:-7px}
+    .timeline-item:nth-child(even)::after{left:-7px}
+    .team-card img{height:220px;object-fit:cover}
+    .stat{font-size:2.5rem;font-weight:700;color:#ffc107}
+
+    /* ============ ≤450 px ============ */
+    @media(max-width:450px){
+      .navbar-brand span{display:none}
+      .hero-sm h1{font-size:1.8rem}
+      .section-title{font-size:1.4rem}
+      .timeline{margin-left:0!important}
+      .timeline-item, .timeline-item:nth-child(odd), .timeline-item:nth-child(even){
+        width:100%;left:0;text-align:left
+      }
+      .timeline-item::after{left:-7px}
+      .team-card img{height:160px}
+    }
+     footer {
+      background: #212529;
+      color: #bbb;
+    }
+    footer a {
+      color: #bbb;
+      transition: .3s;
+    }
+    footer a:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <i class="fa fa-bag-shopping fa-lg text-warning"></i><span>DropXpress</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div id="mainNav" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="pro.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="about.html">About</a></li>
+        
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item">
+          <a class="btn btn-warning ms-lg-3" href="#">
+            <i class="fa fa-shopping-cart"></i>
+            <span id="cart-count" class="badge bg-dark ms-1">0</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO SMALL ============ -->
+<section class="hero-sm d-flex align-items-center">
+  <div class="container text-center hero-content" data-aos="zoom-in">
+    <h1 class="display-5 fw-bold">Who We Are</h1>
+    <p class="lead mb-0">A global team obsessed with making e-commerce effortless.</p>
+  </div>
+</section>
+
+<!-- ============ MISSION & VALUES ============ -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="section-title text-center" data-aos="fade-up">Our Mission</h2>
+    <p class="text-center mb-5" data-aos="fade-up" data-aos-delay="100">
+      Empower entrepreneurs to build thriving businesses without inventory stress.
+    </p>
+
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="p-4 border h-100 text-center">
+          <i class="fa fa-rocket value-icon mb-3"></i>
+          <h6>Speed</h6>
+          <p>Same-day processing from over 30 global hubs.</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="p-4 border h-100 text-center">
+          <i class="fa fa-handshake value-icon mb-3"></i>
+          <h6>Trust</h6>
+          <p>Transparent tracking and world-class support for sellers and shoppers.</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="p-4 border h-100 text-center">
+          <i class="fa fa-lightbulb value-icon mb-3"></i>
+          <h6>Innovation</h6>
+          <p>Tools and insights that keep our merchants ahead of the curve.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TIMELINE ============ -->
+<section class="py-5 bg-light">
+  <div class="container position-relative timeline" style="margin-left:-1px">
+    <h2 class="section-title text-center" data-aos="fade-up">Our Journey</h2>
+
+    <div class="timeline-item" data-aos="fade-right">
+      <h6>2022 – Genesis</h6>
+      <p>Three friends frustrated by slow shipping launch a 2-person warehouse in LA.</p>
+    </div>
+
+    <div class="timeline-item" data-aos="fade-left">
+      <h6>2023 – Global Footprint</h6>
+      <p>Opened facilities in EU & Asia, cutting average delivery time to 5 days.</p>
+    </div>
+
+    <div class="timeline-item" data-aos="fade-right">
+      <h6>2024 – 100K Merchants</h6>
+      <p>Passed the 100 000 seller milestone with a 99.3 % satisfaction rate.</p>
+    </div>
+
+    <div class="timeline-item" data-aos="fade-left">
+      <h6>2025 – AI-Driven Fulfillment</h6>
+      <p>Deployed smart routing & predictive stock to reduce returns by 22 %.</p>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ============ STATS ============ -->
+<section class="py-5 bg-warning text-dark">
+  <div class="container">
+    <div class="row text-center align-items-center g-4">
+      
+      <!-- Countries Served -->
+      <div class="col-6 col-md-3" data-aos="fade-up">
+        <img src="https://cdn-icons-png.flaticon.com/512/197/197484.png" alt="Countries" width="60" class="mb-2">
+        <div class="stat counter fs-3 fw-bold" data-target="120">0</div>
+        <p class="mb-0">Countries Served</p>
+      </div>
+      
+      <!-- Orders Shipped -->
+      <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="100">
+        <img src="https://cdn-icons-png.flaticon.com/512/2554/2554836.png" alt="Orders" width="60" class="mb-2">
+        <div class="stat counter fs-3 fw-bold" data-target="3000000">0</div>
+        <p class="mb-0">Orders Shipped</p>
+      </div>
+      
+      <!-- Active Merchants -->
+      <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="200">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Merchants" width="60" class="mb-2">
+        <div class="stat counter fs-3 fw-bold" data-target="100000">0</div>
+        <p class="mb-0">Active Merchants</p>
+      </div>
+      
+      <!-- Customer Happiness -->
+      <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
+        <img src="https://cdn-icons-png.flaticon.com/512/2584/2584602.png" alt="Happiness" width="60" class="mb-2">
+        <div class="stat counter fs-3 fw-bold" data-target="99">0</div>
+        <p class="mb-0">Customer Happiness %</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ CALL TO ACTION ============ -->
+<section class="py-5">
+  <div class="container" data-aos="fade-up">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-8">
+        <h2 class="fw-bold mb-2">Join our mission.</h2>
+        <p class="mb-0">Let’s grow your brand together – we’ll handle the heavy lifting.</p>
+      </div>
+      <div class="col-lg-4 text-lg-end">
+        <a class="btn btn-dark btn-lg" href="mailto:partners@dropxpress.com">
+          Partner With Us <i class="fa fa-envelope ms-2"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="py-4 bg-dark text-light text-center">
+  <div class="container small">
+    © <span id="year"></span> DropXpress. All rights reserved.
+    <div>
+        <a href="#"><i class="fab fa-facebook mx-2"></i></a>
+        <a href="#"><i class="fab fa-twitter mx-2"></i></a>
+        <a href="#"><i class="fab fa-instagram mx-2"></i></a>
+      </div>
+  </div>
+</footer>
+
+<!-- ============ SCRIPTS ============ -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+AOS.init({duration:800, once:true});
+
+/* -------- Cart counter (shared with other pages) -------- */
+const cartCountEl=document.getElementById("cart-count");
+function updateCart(count){localStorage.setItem("dropxpress-cart",count);cartCountEl.textContent=count}
+updateCart(Number(localStorage.getItem("dropxpress-cart"))||0);
+
+/* -------- Animated counters -------- */
+const counters=document.querySelectorAll(".counter");
+const options={threshold:0.6};
+const speed=200; // lower = faster
+
+function animateCount(el){
+  const target=+el.dataset.target;
+  const inc=Math.max(1,Math.floor(target/speed));
+  let cur=0;
+  const step=()=>{cur+=inc;if(cur>=target){el.textContent=target.toLocaleString();return}
+    el.textContent=cur.toLocaleString();requestAnimationFrame(step)};
+  step();
+}
+
+const observer=new IntersectionObserver((entries)=>{
+  entries.forEach(en=>{if(en.isIntersecting){
+    animateCount(en.target);observer.unobserve(en.target);
+  }});},options);
+
+counters.forEach(c=>observer.observe(c));
+
+/* -------- Current year -------- */
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
